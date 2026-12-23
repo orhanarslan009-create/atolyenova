@@ -1,0 +1,60 @@
+{
+  "brandName": "AtolyeNova",
+  "ownerName": "Orhan Arslan",
+  "tagline": "Krem\/fildişi zemin, kömür siyahı tipografi ve yanık kehribar vurgularla Claude\/Anthropic tarzı seçkin marka sitesi.",
+  "slug": "atolyenova",
+  "themeKey": "sunset",
+  "accentHex": "#EA580C",
+  "footerText": "Orhan Arslan tarafından SiteKur ile yayınlandı.",
+  "customDomain": "",
+  "githubOwner": "orhanarslan009-create",
+  "githubRepo": "atolyenova",
+  "home": {
+    "badge": "Tasarım & Ürün Stüdyosu",
+    "title": "Markanıza karakter katan dijital deneyimler tasarlıyoruz",
+    "subtitle": "Stratejiden arayüz tasarımına, özel domainli web yayınından içerik yönetimine kadar uçtan uca premium çözüm.",
+    "ctaText": "Projeyi Başlat",
+    "metric1Value": "140+",
+    "metric1Label": "Mutlu Marka",
+    "metric2Value": "18",
+    "metric2Label": "Tasarım Ödülü",
+    "metric3Value": "7 gün",
+    "metric3Label": "Teslim Süresi"
+  },
+  "features": {
+    "title": "Zanaat ve teknolojinin buluşma noktası",
+    "subtitle": "Sıradan şablonlardan uzak, müşterilerinizin aklında kalacak detaylar.",
+    "feat1Title": "Editöryal Tipografi",
+    "feat1Desc": "Okunabilirliği yüksek, markanızın duruşunu yansıtan modern başlık hiyerarşisi.",
+    "feat2Title": "Müşteri Admin Paneli",
+    "feat2Desc": "Teslim sonrası kendi ekibiniz web admin panelinden metin ve domain güncelleyebilir.",
+    "feat3Title": "Dönüşüm Odaklı Akış",
+    "feat3Desc": "Her sayfa ziyaretçiyi güvenle aksiyona yönlendiren net çağrılarla kurgulandı.",
+    "feat4Title": "Sıcak & Özgün Renkler",
+    "feat4Desc": "Göz yormayan krem zemin ve güçlü kontrastlı kehribar aksanlarla fark yaratın."
+  },
+  "pricing": {
+    "title": "Yatırımınıza değer katan paketler",
+    "subtitle": "Şeffaf kapsam, sürpriz maliyet olmadan zamanında teslim.",
+    "plan1Name": "Vitrin",
+    "plan1Price": "₺1.450",
+    "plan2Name": "Marka Pro",
+    "plan2Price": "₺2.950",
+    "plan3Name": "Partner",
+    "plan3Price": "Özel"
+  },
+  "about": {
+    "title": "Detaylarda gizli kalite",
+    "subtitle": "Her pikselin ve her kelimenin bir amacı olduğuna inanıyoruz.",
+    "story": "AtölyeNova, dijital dünyada gürültüden sıyrılmak isteyen markalar için kurulan butik bir tasarım stüdyosudur.",
+    "missionTitle": "Felsefemiz",
+    "missionText": "Az ama öz: kalıcı, zamansız ve kullanıcıyı yormayan web ürünleri üretmek."
+  },
+  "contact": {
+    "title": "Yeni hikayenizi birlikte yazalım",
+    "subtitle": "Markanız için özel bir teklif hazırlamamızı ister misiniz?",
+    "contactEmail": "atolye@atolye-nova.app",
+    "location": "İstanbul, Karaköy",
+    "hours": "Pzt - Cum, 09:30 - 18:30"
+  }
+}
