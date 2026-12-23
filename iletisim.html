@@ -1,0 +1,100 @@
+            <!DOCTYPE html>
+            <html lang="tr">
+            <head>
+              <meta charset="UTF-8">
+              <meta name="viewport" content="width=device-width, initial-scale=1.0">
+              <meta name="description" content="Krem/fildişi zemin, kömür siyahı tipografi ve yanık kehribar vurgularla Claude/Anthropic tarzı seçkin marka sitesi.">
+              <title>AtolyeNova — İletişim</title>
+              <link rel="preconnect" href="https://fonts.googleapis.com">
+              <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+              <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+              <link rel="stylesheet" href="styles.css">
+            </head>
+            <body>
+              <header class="site-header">
+                <div class="container nav-wrap">
+                  <a class="brand" href="index.html">
+                    <span class="brand-mark">A</span>
+                    <span data-bind="brandName">AtolyeNova</span>
+                  </a>
+                  <nav class="nav-links" aria-label="Ana menü">
+                    <a href="index.html">Ana Sayfa</a>
+<a href="ozellikler.html">Özellikler</a>
+<a href="fiyatlandirma.html">Fiyatlandırma</a>
+<a href="hakkimizda.html">Hakkımızda</a>
+<a href="iletisim.html" class="active">İletişim</a>
+                  </nav>
+                  <div class="nav-actions">
+                    <a class="nav-admin" href="admin.html">
+                      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+                      <span>Admin</span>
+                    </a>
+                    <button class="menu-btn" type="button" aria-label="Menüyü aç">
+                      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="3" y1="7" x2="21" y2="7"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="17" x2="21" y2="17"/></svg>
+                    </button>
+                  </div>
+                </div>
+              </header>
+              <main class="container">
+                <section class="section">
+  <div class="eyebrow"><span class="pulse-dot"></span> İletişim</div>
+  <h1 class="gradient-text">Yeni hikayenizi birlikte yazalım</h1>
+  <p class="lead">Markanız için özel bir teklif hazırlamamızı ister misiniz?</p>
+  <div class="split-grid">
+    <article class="card">
+      <h3>Doğrudan Ulaşın</h3>
+      <p style="font-size:14px;color:var(--text-muted);margin-bottom:10px">Sorumlu: <strong>Orhan Arslan</strong></p>
+      <div class="info-row">
+        <div>
+          <div style="font-size:12px;color:var(--text-muted)">E-posta</div>
+          <a href="mailto:atolye@atolye-nova.app" style="color:var(--accent);font-weight:700" data-bind="contact.contactEmail">atolye@atolye-nova.app</a>
+        </div>
+      </div>
+      <div class="info-row">
+        <div>
+          <div style="font-size:12px;color:var(--text-muted)">Konum</div>
+          <strong>İstanbul, Karaköy</strong>
+        </div>
+      </div>
+      <div class="info-row">
+        <div>
+          <div style="font-size:12px;color:var(--text-muted)">Çalışma Saatleri</div>
+          <strong>Pzt - Cum, 09:30 - 18:30</strong>
+        </div>
+      </div>
+    </article>
+    <article class="card">
+      <h3>Hızlı Mesaj Gönderin</h3>
+      <form id="publicContactForm" action="mailto:atolye@atolye-nova.app" method="get">
+        <label class="field-label" for="name">Adınız Soyadınız</label>
+        <input class="input-box" id="name" name="subject" type="text" placeholder="Örn. Ayşe Yılmaz" required>
+        <label class="field-label" for="email">E-posta Adresiniz</label>
+        <input class="input-box" id="email" type="email" placeholder="ayse@ornek.com" required>
+        <label class="field-label" for="msg">Mesajınız</label>
+        <textarea class="textarea-box" id="msg" name="body" rows="4" placeholder="Size nasıl yardımcı olabiliriz?" required></textarea>
+        <button class="btn btn-full" type="submit" style="margin-top:16px">Mesaj Gönder</button>
+      </form>
+      <div id="contactStatus" class="alert-box" style="display:none"></div>
+    </article>
+  </div>
+</section>
+              </main>
+              <footer>
+                <div class="container footer-wrap">
+                  <div>
+                    © <strong data-bind="brandName">AtolyeNova</strong> — <span data-bind="footerText">Orhan Arslan tarafından SiteKur ile yayınlandı.</span>
+                    <div style="font-size:12px;margin-top:4px;opacity:0.8">Yayınlayan: Orhan Arslan • Domain: <span class="mono" id="liveDomainBadge">atolyenova.github.io</span></div>
+                  </div>
+                  <div class="footer-links">
+                    <a href="index.html">Ana Sayfa</a>
+                    <a href="ozellikler.html">Özellikler</a>
+                    <a href="fiyatlandirma.html">Fiyatlandırma</a>
+                    <a href="hakkimizda.html">Hakkımızda</a>
+                    <a href="iletisim.html">İletişim</a>
+                    <a href="admin.html">Admin Paneli</a>
+                  </div>
+                </div>
+              </footer>
+              <script src="app.js" defer></script>
+            </body>
+            </html>
